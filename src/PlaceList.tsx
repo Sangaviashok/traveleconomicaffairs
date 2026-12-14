@@ -19,6 +19,7 @@ import {
 } from './honesty'
 import { MapView } from './MapView'
 import { StayBudget } from './StayBudget'
+import { tripCalculatorUrl } from './site-links'
 
 type KindFilter = 'all' | PlaceKind
 
@@ -58,16 +59,17 @@ export function PlaceList({ flagged }: { flagged: ReadonlySet<string> }) {
   return (
     <>
       <header className="hero">
-        <p className="eyebrow">
-          {city.name}, {city.region}
-        </p>
-        <h1>Stays and cafes</h1>
+        <p className="eyebrow">Travel Economic Affairs · {city.name}, {city.region}</p>
+        <h1>What a few days here actually cost</h1>
         <p className="lede">
-          Where to sleep and where to get coffee. Each pin is the mapped
-          location for that address. Notes that read as paid or bot-like stay
-          out of the default list.
+          Stays and cafés with honest notes, map pins, and one overall budget:
+          room, meals, and the ride. Sample planning rates — not live hotel
+          tariffs.
         </p>
         <p className="city-note">{city.note}</p>
+        <p className="site-links">
+          <a href={tripCalculatorUrl}>Full trip calculator</a>
+        </p>
       </header>
 
       <StayBudget stays={stayChoices} selectedId={budgetId} onSelect={setBudgetId} />

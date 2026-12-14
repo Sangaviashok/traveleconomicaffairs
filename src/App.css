@@ -37,6 +37,18 @@
   margin-top: 8px;
 }
 
+.site-links,
+.colophon a {
+  color: var(--sea);
+}
+
+.site-links {
+  margin: 14px 0 0;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
 .toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -165,7 +177,7 @@
   margin: 0 0 4px;
   font-family: var(--serif);
   font-size: 2rem;
-  color: var(--ink);
+  color: var(--sea);
 }
 
 .budget-total dl {
