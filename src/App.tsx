@@ -4,7 +4,7 @@ import { useFlaggedReviews } from './flags'
 import { MissingPlace, PlacePage } from './PlacePage'
 import { PlaceList } from './PlaceList'
 import { useRoute } from './route'
-import { bengaluruUrl, tripCalculatorUrl } from './site-links'
+import { tripCalculatorUrl } from './site-links'
 import './App.css'
 
 function App() {
@@ -33,9 +33,7 @@ function App() {
       {route.kind === 'place' && !place ? <MissingPlace /> : null}
       <footer className="colophon">
         Sample planning rates only — not a live booking or review feed. Pins and
-        roads are from OpenStreetMap.{' '}
-        <a href={tripCalculatorUrl}>Trip calculator</a> ·{' '}
-        <a href={bengaluruUrl}>Bengaluru dinners</a>
+        roads are from OpenStreetMap. <a href={tripCalculatorUrl}>Trip calculator</a>
       </footer>
     </div>
   )

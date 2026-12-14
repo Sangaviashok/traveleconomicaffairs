@@ -6,7 +6,7 @@ import { defineConfig } from 'vite'
 const root = fileURLToPath(new URL('.', import.meta.url))
 
 // GitHub Pages is https://sangaviashok.github.io/traveleconomicaffairs/
-// Home = Varkala stays; /place/ = trip calculator; /bengaluru/ = dinner totals.
+// Home = Varkala stays; /place/ = trip calculator. Bengaluru/city-eats is disabled for now.
 export default defineConfig({
   plugins: [react()],
   base: process.env.GITHUB_ACTIONS ? '/traveleconomicaffairs/' : '/',
@@ -15,7 +15,6 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         place: resolve(root, 'place/index.html'),
-        bengaluru: resolve(root, 'bengaluru/index.html'),
       },
     },
   },

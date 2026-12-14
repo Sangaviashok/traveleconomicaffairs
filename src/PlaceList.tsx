@@ -19,7 +19,7 @@ import {
 } from './honesty'
 import { MapView } from './MapView'
 import { StayBudget } from './StayBudget'
-import { bengaluruUrl, tripCalculatorUrl } from './site-links'
+import { tripCalculatorUrl } from './site-links'
 
 type KindFilter = 'all' | PlaceKind
 
@@ -69,8 +69,6 @@ export function PlaceList({ flagged }: { flagged: ReadonlySet<string> }) {
         <p className="city-note">{city.note}</p>
         <p className="site-links">
           <a href={tripCalculatorUrl}>Full trip calculator</a>
-          {' · '}
-          <a href={bengaluruUrl}>Bengaluru dinners</a>
         </p>
       </header>
 

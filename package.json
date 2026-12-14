@@ -1,11 +1,10 @@
 {
-  "name": "city-eats",
+  "name": "traveleconomicaffairs",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "fetch:osm": "node scripts/fetch-osm.mjs",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"

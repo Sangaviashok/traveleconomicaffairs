@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { formatInr } from './booking/quote'
 import { VARKALA_EXAMPLE, varkalaQuote, type Arrival, type VarkalaStay } from './varkala/quote'
-import { bengaluruUrl, homeUrl } from './site-links'
+import { homeUrl } from './site-links'
 import './side-pages.css'
 
 function addNights(isoDate: string, nights: number): string {
@@ -34,8 +34,6 @@ function VarkalaPage() {
     <div className="page">
       <p className="site-nav">
         <a href={homeUrl}>← Stays and cafés</a>
-        {' · '}
-        <a href={bengaluruUrl}>Bengaluru dinners</a>
       </p>
       <header className="hero-bar">
         <p className="eyebrow">Varkala</p>
