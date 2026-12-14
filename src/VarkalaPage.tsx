@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
 import { formatInr } from './booking/quote'
 import { VARKALA_EXAMPLE, varkalaQuote, type Arrival, type VarkalaStay } from './varkala/quote'
-import './App.css'
+import { bengaluruUrl, homeUrl } from './site-links'
+import './side-pages.css'
 
 function addNights(isoDate: string, nights: number): string {
   const [year, month, day] = isoDate.split('-').map(Number)
@@ -31,13 +32,17 @@ function VarkalaPage() {
 
   return (
     <div className="page">
+      <p className="site-nav">
+        <a href={homeUrl}>← Stays and cafés</a>
+        {' · '}
+        <a href={bengaluruUrl}>Bengaluru dinners</a>
+      </p>
       <header className="hero-bar">
         <p className="eyebrow">Varkala</p>
         <h1>Travel Economic Affairs</h1>
         <p className="lede">
-          Example of a cliff stay in Varkala: the room, the tax on the room, meals
-          in town, and getting there. Change the nights and the room to the days
-          you were there. The total is the whole trip, not just the nightly rate.
+          Nights, people, room, meals, and getting there — one total. Sample planning
+          rates, not a live hotel tariff.
         </p>
       </header>
 
